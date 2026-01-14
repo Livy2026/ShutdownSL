@@ -1,0 +1,365 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		239C436215173C6B78A6F3BC /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BA63187240BBB487BD0C27F /* NotificationService.swift */; };
+		31375EA78B89BD93849F50AC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2BE1F4E73643CDB9D0AFC646 /* Assets.xcassets */; };
+		3176A4FF56C251A7E2AA28BB /* AppKiller.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCB7C2D23A80679B4A75D342 /* AppKiller.swift */; };
+		36CE836E164670B2FB6DF186 /* WiFiMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D62AA85B57D8FBED8D7F29E6 /* WiFiMonitor.swift */; };
+		451CE713E2B88207E3D95E7A /* Rule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A07F91333A2BE0EB73259F6 /* Rule.swift */; };
+		4E02EE31D7299C1C17A64A84 /* ShutdownSLApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3118DD14206FDDB15A1561DC /* ShutdownSLApp.swift */; };
+		63F72FBAA113DE0975700263 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 294D25DD9B7DA951DD2BE481 /* SettingsView.swift */; };
+		BACA8033116EDE7766ED60F1 /* RuleEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A7857E111065225C451BE6E /* RuleEditView.swift */; };
+		F0B29562F1973E326DFB46F5 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36D640D1B08366F29E423C65 /* AppViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		294D25DD9B7DA951DD2BE481 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2BE1F4E73643CDB9D0AFC646 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2D1015A6A245879DEAD10444 /* ShutdownSL.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShutdownSL.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3118DD14206FDDB15A1561DC /* ShutdownSLApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShutdownSLApp.swift; sourceTree = "<group>"; };
+		36D640D1B08366F29E423C65 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		3A07F91333A2BE0EB73259F6 /* Rule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rule.swift; sourceTree = "<group>"; };
+		6BA63187240BBB487BD0C27F /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		7A7857E111065225C451BE6E /* RuleEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleEditView.swift; sourceTree = "<group>"; };
+		9087FA2250236077F3B9A933 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D62AA85B57D8FBED8D7F29E6 /* WiFiMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiMonitor.swift; sourceTree = "<group>"; };
+		DCB7C2D23A80679B4A75D342 /* AppKiller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppKiller.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A88757A006BB4DD36910E99 /* ShutdownSL */ = {
+			isa = PBXGroup;
+			children = (
+				9087FA2250236077F3B9A933 /* Info.plist */,
+				3118DD14206FDDB15A1561DC /* ShutdownSLApp.swift */,
+				B5D6B7E569ED227AAE234972 /* Models */,
+				F3438F289ED8701EFF8BFFC8 /* Resources */,
+				1B003CC5BC96B131B8A797C7 /* Services */,
+				B97BCAB321EFA18657965130 /* ViewModels */,
+				1C39B62F8C0B61BB12495E18 /* Views */,
+			);
+			path = ShutdownSL;
+			sourceTree = "<group>";
+		};
+		1B003CC5BC96B131B8A797C7 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DCB7C2D23A80679B4A75D342 /* AppKiller.swift */,
+				6BA63187240BBB487BD0C27F /* NotificationService.swift */,
+				D62AA85B57D8FBED8D7F29E6 /* WiFiMonitor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1C39B62F8C0B61BB12495E18 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7A7857E111065225C451BE6E /* RuleEditView.swift */,
+				294D25DD9B7DA951DD2BE481 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		48617A1F4192F406DF31D5A6 = {
+			isa = PBXGroup;
+			children = (
+				0A88757A006BB4DD36910E99 /* ShutdownSL */,
+				A654596FC371E6561E9C307A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A654596FC371E6561E9C307A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2D1015A6A245879DEAD10444 /* ShutdownSL.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B5D6B7E569ED227AAE234972 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3A07F91333A2BE0EB73259F6 /* Rule.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B97BCAB321EFA18657965130 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				36D640D1B08366F29E423C65 /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F3438F289ED8701EFF8BFFC8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2BE1F4E73643CDB9D0AFC646 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AD9A6188084CA8A4078A38E1 /* ShutdownSL */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 630B12AF434BAB8A47FE9E37 /* Build configuration list for PBXNativeTarget "ShutdownSL" */;
+			buildPhases = (
+				414385FC92A4F4114B4B64E8 /* Sources */,
+				8A55108E5F4109150DCB2DD8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShutdownSL;
+			packageProductDependencies = (
+			);
+			productName = ShutdownSL;
+			productReference = 2D1015A6A245879DEAD10444 /* ShutdownSL.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2ACDEC8FF4D3C74756EC6277 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 976D92D42349CD931E148A1A /* Build configuration list for PBXProject "ShutdownSL" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 48617A1F4192F406DF31D5A6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AD9A6188084CA8A4078A38E1 /* ShutdownSL */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8A55108E5F4109150DCB2DD8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				31375EA78B89BD93849F50AC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		414385FC92A4F4114B4B64E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3176A4FF56C251A7E2AA28BB /* AppKiller.swift in Sources */,
+				F0B29562F1973E326DFB46F5 /* AppViewModel.swift in Sources */,
+				239C436215173C6B78A6F3BC /* NotificationService.swift in Sources */,
+				451CE713E2B88207E3D95E7A /* Rule.swift in Sources */,
+				BACA8033116EDE7766ED60F1 /* RuleEditView.swift in Sources */,
+				63F72FBAA113DE0975700263 /* SettingsView.swift in Sources */,
+				4E02EE31D7299C1C17A64A84 /* ShutdownSLApp.swift in Sources */,
+				36CE836E164670B2FB6DF186 /* WiFiMonitor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0D568524A777AA04A32CF4AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		4FBEFE52E4A7D723DE958660 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		638509D421328EEDC56B75C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ShutdownSL/ShutdownSL.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = ShutdownSL/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kocoro.ShutdownSL;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		AC6FE34055161FD6F3F07F47 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ShutdownSL/ShutdownSL.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = ShutdownSL/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kocoro.ShutdownSL;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		630B12AF434BAB8A47FE9E37 /* Build configuration list for PBXNativeTarget "ShutdownSL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				638509D421328EEDC56B75C9 /* Debug */,
+				AC6FE34055161FD6F3F07F47 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		976D92D42349CD931E148A1A /* Build configuration list for PBXProject "ShutdownSL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D568524A777AA04A32CF4AE /* Debug */,
+				4FBEFE52E4A7D723DE958660 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2ACDEC8FF4D3C74756EC6277 /* Project object */;
+}
